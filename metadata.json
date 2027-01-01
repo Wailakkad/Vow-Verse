@@ -1,0 +1,6 @@
+{
+  "name": "Vow & Verse",
+  "description": "Digital wedding invitations, made for you and shared in one link.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
